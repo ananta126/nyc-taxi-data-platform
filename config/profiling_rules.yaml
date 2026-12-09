@@ -1,0 +1,22 @@
+# DataSentry profiling and quality rules (extended in later milestones).
+version: 1
+
+dataset:
+  sample_top_values_limit: 10
+  duplicate_sample_limit: 20
+
+quality:
+  required_fields: []
+  primary_key: []
+  allowed_values: {}
+  regex_patterns: {}
+  custom_sql: []
+
+anomaly:
+  enabled: false
+  iqr_multiplier: 1.5
+  z_score_threshold: 3.0
+  business_thresholds: {}
+
+nyc_taxi:
+  enabled: false
