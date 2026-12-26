@@ -46,3 +46,24 @@ quarantine invalid records, create analytical data models, and support reporting
 ## Status
 
 Phase 1 - Environment and repository setup
+
+## DataSentry (milestone 1)
+
+Local-first profiling for CSV and Parquet files using DuckDB (no full-dataset Pandas load).
+
+```bash
+python -m venv .venv
+# Windows: .venv\Scripts\activate
+source .venv/bin/activate
+pip install -r requirements.txt
+python -m pytest -q
+python -m datasentry.desktop_app
+```
+
+Layout:
+
+- `datasentry/` — profiler, schema discovery, column stats, reports, Tkinter UI
+- `config/profiling_rules.yaml` — quality and anomaly rule placeholders
+- `reports/` — generated Excel, CSV, and JSON outputs (gitignored)
+
+Point the desktop app at TLC Yellow Taxi Parquet under `data/raw/` after download.

@@ -25,6 +25,10 @@ data/quarantine/*
 logs/*
 !logs/.gitkeep
 
+# Generated profiling reports
+reports/*
+!reports/.gitkeep
+
 # IDE
 .vscode/
 .idea/
